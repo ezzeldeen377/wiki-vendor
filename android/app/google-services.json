@@ -1,45 +1,139 @@
 {
   "project_info": {
-    "project_number": "870149606924",
-    "project_id": "themok-company",
-    "storage_bucket": "themok-company.firebasestorage.app"
+    "project_number": "369800126244",
+    "project_id": "wikifood-ea352",
+    "storage_bucket": "wikifood-ea352.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:870149606924:android:a0132d851fda70013c6829",
+        "mobilesdk_app_id": "1:369800126244:android:21105e72580c6227211db1",
         "android_client_info": {
-          "package_name": "com.sixamtech.sixam_mart_store_app"
+          "package_name": "com.wikifood.delivery"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "369800126244-urrt2c9hiuu4ht9nfq0jt6qt4v0or01b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.wikifood.delivery",
+            "certificate_hash": "586b134e0f4ed3fcc6a2a0f850f79d662e7dbee1"
+          }
+        },
+        {
+          "client_id": "369800126244-e76se1qv1it7544ftp0ndneeham8ih0q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
-          "current_key": "AIzaSyDpZKxnnVfLFAgnmv6don8ZLN0fl6M4iQw"
+          "current_key": "AIzaSyAN5uCsAVaY4okp5llkaNz_xulnPQJ_ydI"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "369800126244-e76se1qv1it7544ftp0ndneeham8ih0q.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "369800126244-1q36kb2nfeh02i2c3pptu8jcte01gtc6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.wikifood.vendor"
+              }
+            }
+          ]
         }
       }
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:870149606924:android:4be36ceed1f3ff2b3c6829",
+        "mobilesdk_app_id": "1:369800126244:android:3830bb1056697e4c211db1",
         "android_client_info": {
-          "package_name": "com.sixamtech.sixam_mart_user"
+          "package_name": "com.wikifood.user"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "369800126244-dos840ottkjck9skstjhdtnkntjqk51j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.wikifood.user",
+            "certificate_hash": "586b134e0f4ed3fcc6a2a0f850f79d662e7dbee1"
+          }
+        },
+        {
+          "client_id": "369800126244-e76se1qv1it7544ftp0ndneeham8ih0q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
-          "current_key": "AIzaSyDpZKxnnVfLFAgnmv6don8ZLN0fl6M4iQw"
+          "current_key": "AIzaSyAN5uCsAVaY4okp5llkaNz_xulnPQJ_ydI"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "369800126244-e76se1qv1it7544ftp0ndneeham8ih0q.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "369800126244-1q36kb2nfeh02i2c3pptu8jcte01gtc6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.wikifood.vendor"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369800126244:android:e9e7475030c27fec211db1",
+        "android_client_info": {
+          "package_name": "com.wikifood.vendor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "369800126244-ne3fq8656idaa7sd4ugdsu7as9ah75lc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.wikifood.vendor",
+            "certificate_hash": "586b134e0f4ed3fcc6a2a0f850f79d662e7dbee1"
+          }
+        },
+        {
+          "client_id": "369800126244-e76se1qv1it7544ftp0ndneeham8ih0q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAN5uCsAVaY4okp5llkaNz_xulnPQJ_ydI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "369800126244-e76se1qv1it7544ftp0ndneeham8ih0q.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "369800126244-1q36kb2nfeh02i2c3pptu8jcte01gtc6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.wikifood.vendor"
+              }
+            }
+          ]
         }
       }
     }

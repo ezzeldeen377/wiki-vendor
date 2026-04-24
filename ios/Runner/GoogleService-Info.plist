@@ -2,18 +2,24 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>CLIENT_ID</key>
+	<string>369800126244-1q36kb2nfeh02i2c3pptu8jcte01gtc6.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.369800126244-1q36kb2nfeh02i2c3pptu8jcte01gtc6</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>369800126244-dos840ottkjck9skstjhdtnkntjqk51j.apps.googleusercontent.com</string>
 	<key>API_KEY</key>
-	<string>AIzaSyDquJJ0vQH1Wr447ebMHNqOHJzAuWiZEiY</string>
+	<string>AIzaSyDxWSez2kntiKtWlQ6iBNGFoc1gQ9AC4O4</string>
 	<key>GCM_SENDER_ID</key>
-	<string>870149606924</string>
+	<string>369800126244</string>
 	<key>PLIST_VERSION</key>
 	<string>1</string>
 	<key>BUNDLE_ID</key>
-	<string>com.sixamtech.6amMartStore</string>
+	<string>com.wikifood.vendor</string>
 	<key>PROJECT_ID</key>
-	<string>themok-company</string>
+	<string>wikifood-ea352</string>
 	<key>STORAGE_BUCKET</key>
-	<string>themok-company.firebasestorage.app</string>
+	<string>wikifood-ea352.firebasestorage.app</string>
 	<key>IS_ADS_ENABLED</key>
 	<false></false>
 	<key>IS_ANALYTICS_ENABLED</key>
@@ -25,6 +31,6 @@
 	<key>IS_SIGNIN_ENABLED</key>
 	<true></true>
 	<key>GOOGLE_APP_ID</key>
-	<string>1:870149606924:ios:aca4e9d2d5c878f43c6829</string>
+	<string>1:369800126244:ios:0510b47ead639c4c211db1</string>
 </dict>
 </plist>

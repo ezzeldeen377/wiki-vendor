@@ -73,39 +73,40 @@ class _StoreScreenState extends State<StoreScreen>
         return profileController.modulePermission!.myShop!
             ? Scaffold(
                 backgroundColor: Theme.of(context).cardColor,
-                floatingActionButton:
-                    GetBuilder<StoreController>(builder: (storeController) {
-                  return storeController.isFabVisible &&
-                          (storeController.tabIndex == 0 &&
-                              Get.find<ProfileController>()
-                                  .modulePermission!
-                                  .item!)
-                      ? Padding(
-                          padding: EdgeInsets.only(
-                              bottom: isShowingTrialContent ? 100 : 0),
-                          child: FloatingActionButton(
-                            heroTag: 'nothing',
-                            onPressed: () {
-                              if (Get.find<ProfileController>()
-                                  .profileModel!
-                                  .stores![0]
-                                  .itemSection!) {
-                                if (store != null) {
-                                  Get.toNamed(
-                                      RouteHelper.getAddItemRoute(null));
-                                }
-                              } else {
-                                showCustomSnackBar(
-                                    'this_feature_is_blocked_by_admin'.tr);
-                              }
-                            },
-                            backgroundColor: Theme.of(context).primaryColor,
-                            child: Icon(Icons.add,
-                                color: Theme.of(context).cardColor, size: 30),
-                          ),
-                        )
-                      : const SizedBox();
-                }),
+                // floatingActionButton:
+                //     GetBuilder<StoreController>(builder: (storeController) {
+                //   return storeController.isFabVisible &&
+                //           (storeController.tabIndex == 0 &&
+                //               Get.find<ProfileController>()
+                //                   .modulePermission!
+                //                   .item!)
+                //       ? Padding(
+                //           padding: EdgeInsets.only(
+                //               bottom: isShowingTrialContent ? 100 : 0),
+                //           child: FloatingActionButton(
+                //             heroTag: 'nothing',
+                //             onPressed: () {
+                //               if (Get.find<ProfileController>()
+                //                   .profileModel!
+                //                   .stores![0]
+                //                   .itemSection!) {
+                //                 if (store != null) {
+                //                   Get.toNamed(
+                //                       RouteHelper.getAddItemRoute(null));
+                //                 }
+                //               } else {
+                //                 showCustomSnackBar(
+                //                     'this_feature_is_blocked_by_admin'.tr);
+                //               }
+                //             },
+                //             backgroundColor: Theme.of(context).primaryColor,
+                //             child: Icon(Icons.add,
+                //                 color: Theme.of(context).cardColor, size: 30),
+                //           ),
+                //         )
+                //       : const SizedBox();
+                // }),
+
                 body: store != null
                     ? CustomScrollView(
                         physics: const AlwaysScrollableScrollPhysics(),

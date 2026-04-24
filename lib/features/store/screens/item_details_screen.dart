@@ -656,23 +656,23 @@ class _ItemDetailsScreenState extends State<ItemDetailsScreen> {
                             .newVariation!
                         ? 0
                         : Dimensions.paddingSizeDefault),
-                Expanded(
-                  child: CustomButtonWidget(
-                    onPressed: () {
-                      if (Get.find<ProfileController>()
-                          .profileModel!
-                          .stores![0]
-                          .itemSection!) {
-                        Get.toNamed(RouteHelper.getAddItemRoute(item));
-                      } else {
-                        showCustomSnackBar(
-                            'this_feature_is_blocked_by_admin'.tr);
-                      }
-                    },
-                    radius: Dimensions.radiusDefault,
-                    buttonText: 'update_item'.tr,
-                  ),
-                ),
+                // Expanded(
+                //   child: CustomButtonWidget(
+                //     onPressed: () {
+                //       if (Get.find<ProfileController>()
+                //           .profileModel!
+                //           .stores![0]
+                //           .itemSection!) {
+                //         Get.toNamed(RouteHelper.getAddItemRoute(item));
+                //       } else {
+                //         showCustomSnackBar(
+                //             'this_feature_is_blocked_by_admin'.tr);
+                //       }
+                //     },
+                //     radius: Dimensions.radiusDefault,
+                //     buttonText: 'update_item'.tr,
+                //   ),
+                // ),
               ]),
             ),
           ]);

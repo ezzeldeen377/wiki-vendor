@@ -47,29 +47,31 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyCgddKP7DTai4H6lZlfkhIR6DMLbI7B1SA',
-    appId: '1:870149606924:web:189097617b4e21cf3c6829',
-    messagingSenderId: '870149606924',
-    projectId: 'themok-company',
-    authDomain: 'themok-company.firebaseapp.com',
-    storageBucket: 'themok-company.firebasestorage.app',
-    measurementId: 'G-W1S5ZNQSC9',
+    apiKey: 'AIzaSyDOvCpg3lYwIIoJOGgGWduTniaAZaxH7u0',
+    appId: '1:369800126244:web:e1ba597e3f13176d211db1',
+    messagingSenderId: '369800126244',
+    projectId: 'wikifood-ea352',
+    authDomain: 'wikifood-ea352.firebaseapp.com',
+    storageBucket: 'wikifood-ea352.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDpZKxnnVfLFAgnmv6don8ZLN0fl6M4iQw',
-    appId: '1:870149606924:android:a0132d851fda70013c6829',
-    messagingSenderId: '870149606924',
-    projectId: 'themok-company',
-    storageBucket: 'themok-company.firebasestorage.app',
+    apiKey: 'AIzaSyAN5uCsAVaY4okp5llkaNz_xulnPQJ_ydI',
+    appId: '1:369800126244:android:e9e7475030c27fec211db1',
+    messagingSenderId: '369800126244',
+    projectId: 'wikifood-ea352',
+    storageBucket: 'wikifood-ea352.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyDquJJ0vQH1Wr447ebMHNqOHJzAuWiZEiY',
-    appId: '1:870149606924:ios:aca4e9d2d5c878f43c6829',
-    messagingSenderId: '870149606924',
-    projectId: 'themok-company',
-    storageBucket: 'themok-company.firebasestorage.app',
-    iosBundleId: 'com.sixamtech.6amMartStore',
+    apiKey: 'AIzaSyDxWSez2kntiKtWlQ6iBNGFoc1gQ9AC4O4',
+    appId: '1:369800126244:ios:0510b47ead639c4c211db1',
+    messagingSenderId: '369800126244',
+    projectId: 'wikifood-ea352',
+    storageBucket: 'wikifood-ea352.firebasestorage.app',
+    androidClientId: '369800126244-dos840ottkjck9skstjhdtnkntjqk51j.apps.googleusercontent.com',
+    iosClientId: '369800126244-1q36kb2nfeh02i2c3pptu8jcte01gtc6.apps.googleusercontent.com',
+    iosBundleId: 'com.wikifood.vendor',
   );
+
 }
